@@ -1,1 +1,15 @@
-
+{
+  "version": "1.0",
+  "minimumVersion": "1.0",
+  "downloadUrl": "https://github.com/CC-LeeOn/ControlCenter-Releases/releases/download/v1.0/ControlCenter_Setup_v1.0.exe",
+  "sha256": "6D143C56CA46A5E04CB3F62790404F801BD27239B3AF3ECF042533EED02247CC",
+  "sizeBytes": 32407694,
+  "releaseNotes": [
+    "Первый публичный релиз Control Center."
+  ],
+  "changes": [
+    "Главная страница Control Center.",
+    "Управление клавиатурой и приложениями.",
+    "Система настроек и журналирования."
+  ]
+}
